@@ -15,3 +15,7 @@ GitHub Pages: use any standard static-artifact action to upload dist after the c
 Optional source publishing after review: initialize git, commit source, set origin to https://github.com/abzz-bit/reqforge.git, then push the intended branch. Never add dist, node_modules, reqforge-preview.html or qa-results browser profiles to git.
 
 A self-contained file preview can be generated with npm run preview:file after building. File-origin CORS and storage differ from HTTPS hosting. Publicly serving that generated file is not, by itself, evidence of functional deployment.
+
+## Current deployment
+
+Source: https://github.com/abzz-bit/reqforge (main). Live: https://abzz-bit.github.io/reqforge/. GitHub Pages is configured to serve the gh-pages branch root. Publish rebuilt dist contents to that branch after future source changes; pushing source to main alone does not rebuild the deployed assets. A hosted smoke check confirmed rendering, an actual public API GET, refresh persistence, theme switching and JSON export.
