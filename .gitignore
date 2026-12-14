@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env*
+!.env.example
+*.log
+*.tsbuildinfo
+qa-results/
+reqforge-preview.html
+reqforge-source.zip
