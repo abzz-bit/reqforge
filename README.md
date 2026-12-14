@@ -2,8 +2,10 @@
 
 A local-first REST API workbench built with React, TypeScript and browser Fetch. No registration, proxy, telemetry, paid API, or database server. The interface uses compact charcoal surfaces, restrained indigo accents, a request workspace and a resizable response inspector.
 
-Repository: https://github.com/abzz-bit/reqforge (created by the project owner; this source has not been pushed by the implementation agent).
-Live demo: **not deployed or verified yet**. Do not treat a file preview or source download as a deployment.
+Repository: https://github.com/abzz-bit/reqforge
+Live demo: https://abzz-bit.github.io/reqforge/
+
+![ReqForge workspace](docs/screenshots/workspace.png)
 
 ## Quick start
 
@@ -77,9 +79,9 @@ Storage and execution are separated so an optional future sync adapter can be ad
 
 Latest automated run: **42 tests passed** (26 core/privacy/schema/HTML tests, 11 real loopback HTTP tests, 5 React interaction tests), ESLint passed, strict typecheck passed and production build passed. See docs/QA.md for precise verification and blockers.
 
-Real browser QA and screenshots could **not** be completed in the Strawberry Windows sandbox: loopback browser tabs timed out; local Chrome remote-debugging initialization failed or hung despite an isolated profile. A reproducible browser runner is included but is not reported as passed. Node real-network tests do not establish browser CORS compatibility or visual correctness. Theme state and core navigation are covered by jsdom tests, not pixel-level verification.
+Local browser automation was blocked by loopback/profile restrictions. After publication, Strawberry browser smoke tests verified GitHub Pages rendering, a real JSONPlaceholder GET returning HTTP 200, open-tab and history persistence after refresh, light-theme rendering, and successful sanitized workspace JSON download. Genuine production screenshots are included. The standalone browser runner has not passed; this limited smoke check does not establish complete browser coverage.
 
-Pending/limited: independently verify desktop/mobile visuals, keyboard/editor focus behavior, browser refresh/storage and cross-origin requests in a normal browser; capture genuine screenshots; complete deployed-origin smoke tests. No OAuth, cookie sessions, WebSocket/gRPC, scripting/test runner, collection runner, cloud sync, drag-and-drop folder moves, or Postman script execution. Postman auth/scripts/tests/form modes beyond raw are not imported; imported raw bodies are intentionally stripped by export-safe import. Search inputs count matching content; CodeMirror find provides navigation/highlights. Panel sizes are resizable but resize positions do not persist. No screenshot is fabricated.
+Pending/limited: complete mobile/responsive, keyboard/editor focus, full request/auth/body-method matrix, copy/clipboard, HTML iframe and import/export round-trip browser testing. No OAuth, cookie sessions, WebSocket/gRPC, scripting/test runner, collection runner, cloud sync, drag-and-drop folder moves, or Postman script execution. Postman auth/scripts/tests/form modes beyond raw are not imported; imported raw bodies are intentionally stripped by export-safe import. Search inputs count matching content; CodeMirror find provides navigation/highlights. Panel sizes are resizable but resize positions do not persist. No screenshot is fabricated.
 
 ## Deployment
 
